@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S25 S Pen Mod</string>
+    <string name="xposed_description">Remaps the Galaxy S25 Ultra S Pen single press and hold-button double-tap gesture to fixed or context-aware actions.</string>
+</resources>
