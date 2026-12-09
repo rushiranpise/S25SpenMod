@@ -130,3 +130,9 @@ config before distributing it.
 - Dynamic decisions are logged in LSPosed under the `SpenMod` tag as `Dynamic: ...`.
 - The flashlight needs the module's Camera permission. The screenshot and torch paths are the
   least certain parts on a new One UI build; check LSPosed logs tagged `SpenMod` if either fails.
+
+## License
+
+All rights reserved. The source, documentation, and APK are provided for personal viewing and
+evaluation only. Copying, modification, redistribution, mirroring, or republishing any part of
+this project is not permitted without written permission. See [LICENSE](LICENSE).
